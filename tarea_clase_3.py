@@ -13,4 +13,5 @@ diccionario_meses = {
     "11": "Noviembre",
     "12": "Diciembre"}
 fecha_separada = fecha.split("/")
+
 print(f'{fecha_separada[0]} de {diccionario_meses[fecha_separada[1]]} de {fecha_separada[2]}')
